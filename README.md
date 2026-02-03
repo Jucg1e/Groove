@@ -1,36 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎵 Groove
 
-## Getting Started
+**La escena de la música física, cerca de ti.**
 
-First, run the development server:
+Groove es una plataforma diseñada para conectar a coleccionistas de vinilos, CDs y casetes con las tiendas de música independientes locales. Nuestro objetivo es revitalizar el comercio local y facilitar el hallazgo de esa joya musical que buscas.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Características Principales
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **🗺️ Geolocalización de Tiendas:** Encuentra tiendas de discos en un radio cercano a tu ubicación.
+- **🔍 Buscador de Inventario:** Busca discos específicos y descubre qué tienda cercana los tiene en stock.
+- **❤️ Wishlist & Match:** Añade discos a tu lista de deseados y recibe notificaciones cuando una tienda cercana los tenga.
+- **📱 Experiencia Móvil:** Diseñado para funcionar perfectamente en tu móvil (y próximamente como App nativa iOS/Android).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Stack Tecnológico
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Frontend:** [Next.js](https://nextjs.org/) (React Framework)
+- **UI Kit:** [React Bootstrap](https://react-bootstrap.github.io/)
+- **Backend / Base de Datos:** [Supabase](https://supabase.com/) (PostgreSQL + Auth)
+- **Metadata:** Integración con la API de Discogs (catálogo musical)
+- **Mapas:** (Próximamente: Mapbox/Leaflet)
+- **Móvil:** (Próximamente: Capacitor)
 
-## Learn More
+## 🤝 Contribución
 
-To learn more about Next.js, take a look at the following resources:
+Este proyecto está en fase activa de desarrollo. ¡Las sugerencias son bienvenidas!
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Desarrollado con ❤️ para los amantes de la música física.*
